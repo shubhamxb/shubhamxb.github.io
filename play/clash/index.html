@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Level 3 clash list, sample project</title>
+<meta name="description" content="A working sample: find, discuss and fix clashes between pipes, ducts, cable trays and structure on one floor.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M0 6h16v4H0z' fill='%231d5fae'/%3E%3Cpath d='M6 0h4v16H6z' fill='%23c8281e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sheet" id="sheet">
+  <header class="top">
+    <div class="count" id="count" aria-live="polite"></div>
+    <div class="top-act">
+      <span class="sample">Sample project, made-up data</span>
+      <button class="btn quiet" id="reset">Start again</button>
+      <button class="btn main" id="report">Report a clash</button>
+    </div>
+  </header>
+  <main class="stage" id="stage">
+    <div class="head" id="head" hidden></div>
+    <section class="cut" id="cut" hidden aria-label="Section through the clash">
+      <div class="cut-draw"><svg id="section" role="img" aria-label="Section drawing. Drag the highlighted run to move it."></svg></div>
+      <div class="move" id="move"></div>
+    </section>
+    <section class="plan" id="plan" aria-label="Floor plan">
+      <div class="ask" id="ask" hidden></div>
+      <svg id="floor"></svg>
+      <div class="layers" id="layers" role="group" aria-label="Layers"></div>
+      <div class="zoom" role="group" aria-label="Zoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">&minus;</button><button data-z="fit">Fit</button></div>
+    </section>
+  </main>
+  <aside class="side" id="side"></aside>
+  <footer class="block" id="block"></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
