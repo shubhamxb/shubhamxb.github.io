@@ -1,0 +1,16 @@
+# ka:mi
+
+> A small studio. It makes packaging, 3D tours, tools and films, and four checks that AI agents can use.
+
+## Checks
+- [PDF Redaction Checker](https://shubhamxb.github.io/checks/redaction-check/): Checks whether blacked-out text in a PDF is really gone or only covered up, and finds other words nobody can see, before you send the file. Free.
+- [Hidden Info Checker](https://shubhamxb.github.io/checks/hidden-info-check/): Lists what the receiver can find in your Word, Excel, PowerPoint or OpenDocument file or photo that you can't easily see, such as deleted text, comments, hidden sheets, notes and GPS, and says how to remove it. Free.
+- [Link Preview Checker](https://shubhamxb.github.io/checks/link-preview-check/): Shows what people will see when a link is shared on WhatsApp, Facebook, Slack, LinkedIn or X, and finds why the picture, title or text is missing. Free.
+- [Landing Page Maker and Checker](https://shubhamxb.github.io/checks/finished-page/): Makes a landing page designed from your own trade, then opens it in a real browser on three screen widths, measures it, fixes what it finds and measures again before you see it. $12.
+
+## Good to know
+- The PDF check also runs in the browser. The file stays on the device.
+- The checks are offered on Agensi, a marketplace for AI agent skills.
+
+## Site
+- [All pages](https://shubhamxb.github.io/sitemap.xml)
